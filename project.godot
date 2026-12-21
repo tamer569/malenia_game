@@ -1,0 +1,33 @@
+; Engine configuration file.
+; Generated for Godot 4.3+ (Forward+ Renderer)
+
+config_version=5
+
+[application]
+
+config/name="Elden Ring: Blade of Miquella (Godot 4)"
+config/description="3D Boss Fight Arena inspired by Elden Ring (Malenia, Blade of Miquella) with realistic water reflections, Volumetric Fog, SSR/SSAO/SDFGI, 2-phase AI, and drop-in .glb model support."
+run/main_scene="res://scenes/arena.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+InputSetup="*res://scripts/input_setup.gd"
+AudioManager="*res://scripts/audio_manager.gd"
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/directional_shadow/size=4096
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=4
+environment/screen_space_roughness_limiter/enabled=true
+textures/default_filters/anisotropic_filtering_level=4
